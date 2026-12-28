@@ -184,7 +184,7 @@ function Footer() {
           <h3>Contact</h3>
           <a href="tel:+919830957967">+91 9830957967</a>
           <a href="mailto:atul@linkincfo.com">atul@linkincfo.com</a>
-          <span>Kolkata, India</span>
+          <span>Unit No. 7, 2nd Floor. Synergy Workspace, Plot No. D 2/2, Block EP &amp; GP, Sector V, Salt Lake, Kolkata - 700091</span>
         </div>
       </div>
       <div className="footer-bottom">
